@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haughton Elevators - Innovating Heights Since 2000</title>
+    <meta name="description" content="Haughton Elevators - Designing, manufacturing, and installing high-quality, cost-efficient elevator solutions tailored to your needs since 2000.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <h3 class="mb-0">Haughton Elevators</h3>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products">Our Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#why-choose-us">Why Choose Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+            <div class="row h-100 align-items-center justify-content-center">
+                <div class="col-lg-8 col-md-10 text-center">
+                    <!-- Animated Opening Image -->
+                    <div class="hero-image-container" data-aos="zoom-in" data-aos-duration="1200">
+                        <img src="opening.png" alt="Haughton Elevators" class="hero-opening-image">
+                    </div>
+                    <!-- CTA Button -->
+                    <div class="hero-cta-container" data-aos="fade-up" data-aos-delay="600">
+                        <a href="#contact" class="btn btn-primary btn-lg cta-button">
+                            <i class="fas fa-quote-right me-2"></i>Request a Quote
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h2 class="section-title">Pioneering Technologically Advanced Vertical Transport Solutions</h2>
+                    <p class="section-text">Founded in 2000, Haughton Elevators is dedicated to providing reliable, efficient, and safe vertical transport solutions. We specialize in designing and delivering elevator systems tailored to your specific requirements, ensuring efficiency, safety, and style.</p>
+                    <div class="company-stats mt-4">
+                        <div class="row text-center">
+                            <div class="col-4">
+                                <div class="stat-item">
+                                    <h3 class="stat-number" data-target="25">0</h3>
+                                    <p class="stat-label">Years Experience</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat-item">
+                                    <h3 class="stat-number" data-target="1000">0</h3>
+                                    <p class="stat-label">Projects Completed</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat-item">
+                                    <h3 class="stat-number" data-target="400">0</h3>
+                                    <p class="stat-label">Happy Clients</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="about-image">
+                        <!-- Team image placeholder -->
+                        <img src="haughton-team.png" alt="Haughton Elevators Team" class="img-fluid rounded shadow">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5" data-aos="fade-up">
+                    <h2 class="section-title">A Wide Range of Quality Elevator Products</h2>
+                    <p class="section-subtitle">Choose from our comprehensive range of elevator solutions</p>
+                </div>
+            </div>
+            
+            <!-- Product Slider -->
+            <div class="product-slider-container" data-aos="fade-up" data-aos-delay="200">
+                <div class="slider-wrapper">
+                    <button class="slider-btn slider-btn-left" id="prevBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    
+                    <div class="products-slider" id="productsSlider">
+                        <div class="product-slide active">
+                            <div class="product-item">
+                                <img src="passenger-lift.png" alt="Passenger Lifts" class="product-img">
+                                <div class="product-details">
+                                    <h5>Passenger Lifts</h5>
+                                    <p>Modern and efficient passenger transportation</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-slide">
+                            <div class="product-item">
+                                <img src="hospital-lift.png" alt="Hospital Lifts" class="product-img">
+                                <div class="product-details">
+                                    <h5>Hospital Lifts</h5>
+                                    <p>Specialized lifts for medical facilities</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-slide">
+                            <div class="product-item">
+                                <img src="goods-lift.png" alt="Goods Lifts" class="product-img">
+                                <div class="product-details">
+                                    <h5>Goods Lifts</h5>
+                                    <p>Heavy-duty cargo transportation solutions</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-slide">
+                            <div class="product-item">
+                                <img src="car-lift.png" alt="Car Lifts" class="product-img">
+                                <div class="product-details">
+                                    <h5>Car Lifts</h5>
+                                    <p>Automotive vertical transportation systems</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-slide">
+                            <div class="product-item">
+                                <img src="dumb-waiter.png" alt="Dumbwaiter Lifts" class="product-img">
+                                <div class="product-details">
+                                    <h5>Dumbwaiter Lifts</h5>
+                                    <p>Compact service elevators for small loads</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="slider-btn slider-btn-right" id="nextBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <!-- Slider Dots/Indicators -->
+                <div class="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                    <span class="dot" data-slide="4"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5" data-aos="fade-up">
+                    <h2 class="section-title">Explore Our Customization Options</h2>
+                    <p class="section-subtitle">Discover the endless possibilities to personalize your elevator experience</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="customization-card h-100">
+                        <div class="card-image">
+                            <img src="DOORS/Automatic_Telescopic_doors.png" alt="Elevator Door Types" class="img-fluid">
+                        </div>
+                        <div class="card-content">
+                            <h4>Elevator Door Types</h4>
+                            <p>From classic swing doors to modern automatic telescopic designs, choose the perfect entrance for your elevator.</p>
+                            <button class="view-details-btn" data-card="0">View More Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="customization-card h-100">
+                        <div class="card-image">
+                            <img src="CUSTOM_CABIN_DESIGNS/Screenshot 2025-09-10 155948.png" alt="Cabin and Floor Designs" class="img-fluid">
+                        </div>
+                        <div class="card-content">
+                            <h4>Cabin and Floor Designs</h4>
+                            <p>Select from a range of materials like sleek stainless steel, versatile mild steel, or panoramic glass to create your desired ambiance.</p>
+                            <button class="view-details-btn" data-card="1">View More Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="customization-card h-100">
+                        <div class="card-image">
+                            <img src="ButtonPanel/button-panel.png" alt="Button & Panel Designs" class="img-fluid">
+                        </div>
+                        <div class="card-content">
+                            <h4>Button & Panel Designs</h4>
+                            <p>Customize your elevator's control panels with traditional push buttons or modern touch-sensitive LED screens for an interactive experience.</p>
+                            <button class="view-details-btn" data-card="2">View More Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="customization-card h-100">
+                        <div class="card-image">
+                            <img src="CabinMat/premiumcab.png" alt="Premium Materials & Finishes" class="img-fluid">
+                        </div>
+                        <div class="card-content">
+                            <h4>Premium Materials & Finishes</h4>
+                            <p>We offer a variety of high-quality cabin and flooring materials including stainless steel, wood, lacquered glass, and custom floor designs to match your style.</p>
+                            <button class="view-details-btn" data-card="3">View More Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customization Modal -->
+    <div id="customizationModal" class="customization-modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <button class="modal-nav modal-nav-left" id="modalPrev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            
+            <button class="modal-nav modal-nav-right" id="modalNext">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            
+            <div class="modal-slider" id="modalSlider">
+                <!-- Slide 1: Door Types -->
+                <div class="modal-slide active">
+                    <div class="slide-content">
+                        <div class="slide-text full-width">
+                            <h3>Elevator Door Types</h3>
+                            <div class="images-grid">
+                                <div class="image-item">
+                                    <img src="DOORS/collapsible_doors.png" alt="Collapsible Doors">
+                                    <div class="image-info">
+                                        <h5>Collapsible Doors</h5>
+                                        <p>Space-saving design for limited openings</p>
+                                    </div>
+                                </div>
+                                <div class="image-item">
+                                    <img src="DOORS/swing_doors.png" alt="Swing Doors">
+                                    <div class="image-info">
+                                        <h5>Swing Doors</h5>
+                                        <p>Classic and secure entry experience</p>
+                                    </div>
+                                </div>
+                                <div class="image-item">
+                                    <img src="DOORS/Automatic_Telescopic_doors.png" alt="Telescopic Doors">
+                                    <div class="image-info">
+                                        <h5>Telescopic Doors</h5>
+                                        <p>Automatic convenience & accessibility</p>
+                                    </div>
+                                </div>
+                                <div class="image-item">
+                                    <img src="DOORS/Center_Openong_Doors.png" alt="Center Opening Doors">
+                                    <div class="image-info">
+                                        <h5>Center Opening</h5>
+                                        <p>Wide entryway with modern aesthetic</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 2: Cabin and Floor Designs -->
+                <div class="modal-slide">
+                    <div class="slide-content">
+                        <div class="slide-text full-width">
+                            <h3>Cabin and Floor Designs</h3>
+                            <div class="images-grid cabin-designs">
+                                <div class="image-item">
+                                    <img src="CUSTOM_CABIN_DESIGNS/Screenshot 2025-09-10 155948.png" alt="Stainless Steel Design">
+                                    <div class="image-info">
+                                        <h5>Stainless Steel</h5>
+                                        <p>Sleek & durable finish</p>
+                                    </div>
+                                </div>
+                                <div class="image-item">
+                                    <img src="CUSTOM_CABIN_DESIGNS/Screenshot 2025-09-10 160019.png" alt="Glass Design">
+                                    <div class="image-info">
+                                        <h5>Glass Panoramic</h5>
+                                        <p>Stunning views & openness</p>
+                                    </div>
+                                </div>
+                                <div class="image-item">
+                                    <img src="CUSTOM_CABIN_DESIGNS/Screenshot 2025-09-10 160045.png" alt="Luxury Floor">
+                                    <div class="image-info">
+                                        <h5>Luxury Materials</h5>
+                                        <p>Stone & wood finishes</p>
+                                    </div>
+                                </div>
+                                <div class="image-item">
+                                    <img src="CUSTOM_CABIN_DESIGNS/Screenshot 2025-09-10 160211.png" alt="Premium Design">
+                                    <div class="image-info">
+                                        <h5>Premium Design</h5>
+                                        <p>Elegant styling & comfort</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 3: Button & Panel Designs -->
+                <div class="modal-slide">
+                    <div class="slide-content">
+                        <div class="slide-text full-width">
+                            <h3>Button & Panel Designs (COP & LOP)</h3>
+                            <div class="images-grid">
+                                <div class="image-item">
+                                    <img src="ButtonPanel/pushbutton.png" alt="Push Button System">
+                                    <div class="image-info">
+                                        <h5>Push Button</h5>
+                                        <p>Traditional raised buttons with braille</p>
+                                    </div>
+                                </div>
+                                <div class="image-item">
+                                    <img src="ButtonPanel/touchbutton.png" alt="Touch System">
+                                    <div class="image-info">
+                                        <h5>Touch Screen</h5>
+                                        <p>Modern tap interface for hygiene</p>
+                                    </div>
+                                </div>
+                                <div class="image-item">
+                                    <img src="ButtonPanel/leddisplay.png" alt="LED Screen">
+                                    <div class="image-info">
+                                        <h5>LED Display</h5>
+                                        <p>Dynamic screens with real-time info</p>
+                                    </div>
+                                </div>
+                                <div class="image-item">
+                                    <img src="ButtonPanel/premiumpanel.png" alt="Premium Panel">
+                                    <div class="image-info">
+                                        <h5>Premium Panel</h5>
+                                        <p>Luxury finishes & advanced features</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 4: Materials & Finishes -->
+                <div class="modal-slide">
+                    <div class="slide-content">
+                        <div class="slide-text full-width">
+                            <h3>Premium Materials & Finishes</h3>
+                            <div class="images-grid">
+                                <div class="image-item">
+                                    <img src="CabinMat/cabinmaterials.png" alt="Cabin Materials">
+                                    <div class="image-info">
+                                        <h5>Cabin Materials</h5>
+                                        <p>Steel, glass, wood & luxury options</p>
+                                    </div>
+                                </div>
+                                <div class="image-item">
+                                    <img src="CabinMat/glass.png" alt="Glass Options">
+                                    <div class="image-info">
+                                        <h5>Glass Options</h5>
+                                        <p>Panoramic views & modern aesthetics</p>
+                                    </div>
+                                </div>
+                                <div class="image-item">
+                                    <img src="CabinMat/mildsteel.png" alt="Mild Steel">
+                                    <div class="image-info">
+                                        <h5>Mild Steel</h5>
+                                        <p>Budget-friendly & versatile finishes</p>
+                                    </div>
+                                </div>
+                                <div class="image-item">
+                                    <img src="CabinMat/premiumcab.png" alt="Premium Materials">
+                                    <div class="image-info">
+                                        <h5>Premium Materials</h5>
+                                        <p>Luxury textures & custom finishes</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose-us" class="why-choose-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5" data-aos="fade-up">
+                    <h2 class="section-title">Why Choose Haughton Elevators?</h2>
+                    <p class="section-subtitle">Discover what sets us apart in the elevator industry</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Technical Proficiency</h4>
+                            <p>Utilizing cutting-edge technology for innovative, efficient, and reliable elevator solutions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Customization</h4>
+                            <p>Extensive options to tailor every aspect of your elevator system to your design preferences and functional needs</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Safety Focus</h4>
+                            <p>Prioritizing safety at every stage, from meticulous installation to routine maintenance, adhering to the strictest standards</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <div class="feature-content">
+                            <h4>Affordable Prices</h4>
+                            <p>Offering top-quality solutions at competitive prices, ensuring the best value without compromising on quality or safety</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newspaper Story Section -->
+    <section class="newspaper-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                    <div class="newspaper-image">
+                        <img src="newspaper.png" alt="Haughton Elevators in News" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="newspaper-content">
+                        <h2 class="newspaper-title">
+                            <span class="letter-animation" data-letter="H">H</span>
+                            <span class="letter-animation" data-letter="A">A</span>
+                            <span class="letter-animation" data-letter="U">U</span>
+                            <span class="letter-animation" data-letter="G">G</span>
+                            <span class="letter-animation" data-letter="H">H</span>
+                            <span class="letter-animation" data-letter="T">T</span>
+                            <span class="letter-animation" data-letter="O">O</span>
+                            <span class="letter-animation" data-letter="N">N</span>
+                            <span class="space"></span>
+                            <span class="letter-animation" data-letter="E">E</span>
+                            <span class="letter-animation" data-letter="L">L</span>
+                            <span class="letter-animation" data-letter="E">E</span>
+                            <span class="letter-animation" data-letter="V">V</span>
+                            <span class="letter-animation" data-letter="A">A</span>
+                            <span class="letter-animation" data-letter="T">T</span>
+                            <span class="letter-animation" data-letter="O">O</span>
+                            <span class="letter-animation" data-letter="R">R</span>
+                            <span class="letter-animation" data-letter="S">S</span>
+                        </h2>
+                        <div class="newspaper-story">
+                            <p class="story-line" data-delay="0">We are proud to share the exciting story of Haughton Elevators also featured in the news, a rising star in our city's elevator industry.</p>
+                            <p class="story-line" data-delay="1">Founded in 2000 by Vamshi Sathuluri, Haughton Elevators has quickly become a trusted name, providing exceptional service and quality to their customers.</p>
+                            <p class="story-line" data-delay="2">Their commitment to using top-notch materials and universal spare parts ensures smooth operation and efficient repairs, while their one-year guarantee demonstrates their dedication to customer satisfaction.</p>
+                            <p class="story-line" data-delay="3">With over 400 elevators gracing buildings across Telangana and a focus on safety and affordability, Haughton Elevators is a company on the move, driven by a commitment to excellence and a founder with a strong social conscience.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="footer-widget">
+                        <h4>Haughton Elevators</h4>
+                        <p class="footer-tagline">A Company You Can Trust</p>
+                        <p class="footer-description">Founded in 2000, we are dedicated to providing reliable, efficient, and safe vertical transport solutions tailored to your specific requirements.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="footer-widget">
+                        <h5>Contact Information</h5>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <span>+91 9963862723</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>info@haughtonelevators.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>1-11-301/2, Bhagvanthapur, Begumpet, Hyderabad, Telangana 500016</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="footer-widget">
+                        <h5>Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#products">Our Products</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="copyright">© 2025 Haughton Elevators. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" style="display: none;">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Floor Indicator -->
+    <div id="floorIndicator" class="floor-indicator">
+        <div class="floor-display">
+            <div class="floor-number">1st</div>
+            <div class="floor-label">Floor</div>
+        </div>
+        <div class="floor-elevator">
+            <i class="fas fa-building"></i>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
