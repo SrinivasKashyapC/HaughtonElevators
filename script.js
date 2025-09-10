@@ -642,14 +642,14 @@ if (ctaButton) {
             this.style.transform = 'scale(1)';
         }, 150);
         
-        // Scroll to contact section
-        const contactSection = document.getElementById('contact');
-        if (contactSection) {
-            contactSection.scrollIntoView({ behavior: 'smooth' });
+        // Scroll to quotation section
+        const quotationSection = document.getElementById('quotation');
+        if (quotationSection) {
+            quotationSection.scrollIntoView({ behavior: 'smooth' });
         }
         
         // Show notification
-        showNotification('Please find our contact information below. We would love to hear from you!', 'info');
+        showNotification('Please tell us about your elevator requirements below!', 'info');
     });
 }
 

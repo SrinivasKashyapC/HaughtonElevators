@@ -62,7 +62,7 @@
                     </div>
                     <!-- CTA Button -->
                     <div class="hero-cta-container" data-aos="fade-up" data-aos-delay="600">
-                        <a href="#contact" class="btn btn-primary btn-lg cta-button">
+                        <a href="#quotation" class="btn btn-primary btn-lg cta-button">
                             <i class="fas fa-quote-right me-2"></i>Request a Quote
                         </a>
                     </div>
@@ -536,6 +536,159 @@
         </div>
     </section>
 
+    <!-- Quotation Section -->
+    <section id="quotation" class="quotation-section py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="section-header text-center mb-5" data-aos="fade-up">
+                        <h2 class="section-title">Request Your Custom Quotation</h2>
+                        <p class="section-subtitle">Tell us about your elevator requirements and we'll get back to you with a detailed quote</p>
+                    </div>
+                    
+                    <div class="quotation-form-container" data-aos="fade-up" data-aos-delay="200">
+                        <form id="quotationForm" class="quotation-form">
+                            <!-- Section 1: Types of Elevators -->
+                            <div class="form-group mb-4">
+                                <h5 class="form-section-title">Type of Elevator</h5>
+                                <div class="radio-group">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="elevatorType" id="carLift" value="Car Lift">
+                                        <label class="form-check-label" for="carLift">Car Lift</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="elevatorType" id="goodsLift" value="Goods Lift">
+                                        <label class="form-check-label" for="goodsLift">Goods Lift</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="elevatorType" id="hospitalLift" value="Hospital Lift">
+                                        <label class="form-check-label" for="hospitalLift">Hospital Lift</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="elevatorType" id="residentialLift" value="Residential Lift">
+                                        <label class="form-check-label" for="residentialLift">Residential Lift</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="elevatorType" id="dumbwaiterLift" value="Dumbwaiter Lift">
+                                        <label class="form-check-label" for="dumbwaiterLift">Dumbwaiter Lift</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Section 2: Door Type -->
+                            <div class="form-group mb-4">
+                                <h5 class="form-section-title">Door Type</h5>
+                                <div class="radio-group">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="doorType" id="telescopicDoors" value="Telescopic Doors">
+                                        <label class="form-check-label" for="telescopicDoors">Telescopic Doors</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="doorType" id="centerOpeningDoors" value="Center Opening Doors">
+                                        <label class="form-check-label" for="centerOpeningDoors">Center Opening Doors</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="doorType" id="collapsibleDoors" value="Collapsible Doors">
+                                        <label class="form-check-label" for="collapsibleDoors">Collapsible Doors</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="doorType" id="swingDoors" value="Swing Doors">
+                                        <label class="form-check-label" for="swingDoors">Swing Doors</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Section 3: Custom Cabin and Floors -->
+                            <div class="form-group mb-4">
+                                <h5 class="form-section-title">Do you need custom cabin and floors design?</h5>
+                                <div class="radio-group">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="customDesign" id="customYes" value="Yes">
+                                        <label class="form-check-label" for="customYes">Yes</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="customDesign" id="customNo" value="No">
+                                        <label class="form-check-label" for="customNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Section 4: Button Panel -->
+                            <div class="form-group mb-4">
+                                <h5 class="form-section-title">Do you need button panel?</h5>
+                                <div class="radio-group">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="buttonPanel" id="panelYes" value="Yes">
+                                        <label class="form-check-label" for="panelYes">Yes</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="buttonPanel" id="panelNo" value="No">
+                                        <label class="form-check-label" for="panelNo">No</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Section 5: Additional Information -->
+                            <div class="form-group mb-4">
+                                <h5 class="form-section-title">Any additional information? <span class="optional-label">(Optional)</span></h5>
+                                <div class="textarea-container">
+                                    <textarea class="form-control" id="additionalInfo" name="additionalInfo" rows="4" placeholder="Please provide any specific requirements, dimensions, or special needs for your elevator..."></textarea>
+                                </div>
+                            </div>
+
+                            <!-- Contact Options -->
+                            <div class="contact-options mt-5">
+                                <div class="row justify-content-center">
+                                    <div class="col-md-4 mb-3">
+                                        <button type="button" id="emailBtn" class="btn btn-primary btn-lg w-100 contact-btn">
+                                            <i class="fas fa-envelope me-2"></i>Mail Us
+                                        </button>
+                                    </div>
+                                    <div class="col-md-4 mb-3">
+                                        <button type="button" id="whatsappBtn" class="btn btn-success btn-lg w-100 contact-btn">
+                                            <i class="fab fa-whatsapp me-2"></i>WhatsApp Us
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Choice Modal -->
+    <div class="modal fade" id="whatsappModal" tabindex="-1" aria-labelledby="whatsappModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="whatsappModalLabel">Choose WhatsApp Option</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <p class="mb-4">How would you like to send your quotation request?</p>
+                    <div class="row">
+                        <div class="col-6">
+                            <button type="button" id="whatsappWebBtn" class="btn btn-success btn-lg w-100 mb-2" data-bs-dismiss="modal">
+                                <i class="fab fa-whatsapp me-2"></i>
+                                WhatsApp Web
+                            </button>
+                            <small class="text-muted">Opens in browser</small>
+                        </div>
+                        <div class="col-6">
+                            <button type="button" id="whatsappAppBtn" class="btn btn-outline-success btn-lg w-100 mb-2" data-bs-dismiss="modal">
+                                <i class="fas fa-mobile-alt me-2"></i>
+                                WhatsApp App
+                            </button>
+                            <small class="text-muted">Opens mobile app</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- Footer -->
     <footer id="contact" class="footer-section">
         <div class="container">
@@ -610,5 +763,218 @@
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <!-- Custom JavaScript -->
     <script src="script.js"></script>
+    
+    <!-- Quotation Form JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const emailBtn = document.getElementById('emailBtn');
+            const whatsappBtn = document.getElementById('whatsappBtn');
+            const whatsappWebBtn = document.getElementById('whatsappWebBtn');
+            const whatsappAppBtn = document.getElementById('whatsappAppBtn');
+            let currentFormData = null; // Store form data when modal opens
+
+            // Function to collect form data
+            function collectFormData() {
+                const formData = {
+                    elevatorType: '',
+                    doorType: '',
+                    customDesign: '',
+                    buttonPanel: '',
+                    additionalInfo: ''
+                };
+
+                // Get elevator type
+                const elevatorType = document.querySelector('input[name="elevatorType"]:checked');
+                if (elevatorType) {
+                    formData.elevatorType = elevatorType.value;
+                }
+
+                // Get door type
+                const doorType = document.querySelector('input[name="doorType"]:checked');
+                if (doorType) {
+                    formData.doorType = doorType.value;
+                }
+
+                // Get custom design preference
+                const customDesign = document.querySelector('input[name="customDesign"]:checked');
+                if (customDesign) {
+                    formData.customDesign = customDesign.value;
+                }
+
+                // Get button panel preference
+                const buttonPanel = document.querySelector('input[name="buttonPanel"]:checked');
+                if (buttonPanel) {
+                    formData.buttonPanel = buttonPanel.value;
+                }
+
+                // Get additional information
+                const additionalInfo = document.getElementById('additionalInfo');
+                if (additionalInfo && additionalInfo.value.trim()) {
+                    formData.additionalInfo = additionalInfo.value.trim();
+                }
+
+                return formData;
+            }
+
+            // Function to create WhatsApp message
+            function createWhatsAppMessage(data) {
+                let message = "Hello Haughton Elevators! 🏢\n\n";
+                message += "I would like to request a quotation for an elevator with the following specifications:\n\n";
+
+                // Elevator Type
+                if (data.elevatorType) {
+                    message += "🔧 *Elevator Type:* " + data.elevatorType + "\n";
+                } else {
+                    message += "🔧 *Elevator Type:* Not specified\n";
+                }
+
+                // Door Type
+                if (data.doorType) {
+                    message += "🚪 *Door Type:* " + data.doorType + "\n";
+                } else {
+                    message += "🚪 *Door Type:* Not specified\n";
+                }
+
+                // Custom Design
+                if (data.customDesign) {
+                    message += "🎨 *Custom Cabin & Floors Design:* " + data.customDesign + "\n";
+                } else {
+                    message += "🎨 *Custom Cabin & Floors Design:* Not specified\n";
+                }
+
+                // Button Panel
+                if (data.buttonPanel) {
+                    message += "🔲 *Button Panel Required:* " + data.buttonPanel + "\n";
+                } else {
+                    message += "🔲 *Button Panel Required:* Not specified\n";
+                }
+
+                // Additional Information
+                if (data.additionalInfo) {
+                    message += "\n📝 *Additional Information:*\n" + data.additionalInfo + "\n";
+                }
+
+                message += "\nPlease provide me with a detailed quotation and timeline for this elevator installation.\n\n";
+                message += "Thank you! 😊";
+
+                return message;
+            }
+
+            // Function to send via WhatsApp Web
+            function sendViaWhatsAppWeb(message) {
+                const encodedMessage = encodeURIComponent(message);
+                const whatsappWebURL = `https://web.whatsapp.com/send?phone=919347674457&text=${encodedMessage}`;
+                window.open(whatsappWebURL, '_blank');
+            }
+
+            // Function to send via WhatsApp App
+            function sendViaWhatsAppApp(message) {
+                const encodedMessage = encodeURIComponent(message);
+                const whatsappAppURL = `https://wa.me/919347674457?text=${encodedMessage}`;
+                window.open(whatsappAppURL, '_blank');
+            }
+
+            // Function to create email content
+            function createEmailContent(data) {
+                let emailBody = "Hello Haughton Elevators,\n\n";
+                emailBody += "I would like to request a quotation for an elevator with the following specifications:\n\n";
+
+                // Elevator Type
+                if (data.elevatorType) {
+                    emailBody += "Elevator Type: " + data.elevatorType + "\n";
+                } else {
+                    emailBody += "Elevator Type: Not specified\n";
+                }
+
+                // Door Type
+                if (data.doorType) {
+                    emailBody += "Door Type: " + data.doorType + "\n";
+                } else {
+                    emailBody += "Door Type: Not specified\n";
+                }
+
+                // Custom Design
+                if (data.customDesign) {
+                    emailBody += "Custom Cabin & Floors Design: " + data.customDesign + "\n";
+                } else {
+                    emailBody += "Custom Cabin & Floors Design: Not specified\n";
+                }
+
+                // Button Panel
+                if (data.buttonPanel) {
+                    emailBody += "Button Panel Required: " + data.buttonPanel + "\n";
+                } else {
+                    emailBody += "Button Panel Required: Not specified\n";
+                }
+
+                // Additional Information
+                if (data.additionalInfo) {
+                    emailBody += "\nAdditional Information:\n" + data.additionalInfo + "\n";
+                }
+
+                emailBody += "\nPlease provide me with a detailed quotation and timeline for this elevator installation.\n\n";
+                emailBody += "Thank you for your time and consideration.\n\n";
+                emailBody += "Best regards";
+
+                return emailBody;
+            }
+
+            // Function to send via Email (Gmail)
+            function sendViaEmail(subject, body) {
+                const emailAddress = 'srinivaskashyapcw@gmail.com';
+                const encodedSubject = encodeURIComponent(subject);
+                const encodedBody = encodeURIComponent(body);
+                const gmailURL = `https://mail.google.com/mail/?view=cm&to=${emailAddress}&su=${encodedSubject}&body=${encodedBody}`;
+                window.open(gmailURL, '_blank');
+            }
+
+            // Email button click handler
+            emailBtn.addEventListener('click', function() {
+                const formData = collectFormData();
+                
+                // Check if at least elevator type is selected
+                if (!formData.elevatorType) {
+                    alert('Please select at least the elevator type before sending the email.');
+                    return;
+                }
+                
+                const subject = 'Quotation Request for Haughton Elevators';
+                const emailBody = createEmailContent(formData);
+                sendViaEmail(subject, emailBody);
+            });
+
+            // WhatsApp button click handler - opens modal
+            whatsappBtn.addEventListener('click', function() {
+                const formData = collectFormData();
+                
+                // Check if at least elevator type is selected
+                if (!formData.elevatorType) {
+                    alert('Please select at least the elevator type before sending the message.');
+                    return;
+                }
+                
+                // Store form data and show modal
+                currentFormData = formData;
+                const whatsappModal = new bootstrap.Modal(document.getElementById('whatsappModal'));
+                whatsappModal.show();
+            });
+
+            // WhatsApp Web button handler
+            whatsappWebBtn.addEventListener('click', function() {
+                if (currentFormData) {
+                    const message = createWhatsAppMessage(currentFormData);
+                    sendViaWhatsAppWeb(message);
+                }
+            });
+
+            // WhatsApp App button handler
+            whatsappAppBtn.addEventListener('click', function() {
+                if (currentFormData) {
+                    const message = createWhatsAppMessage(currentFormData);
+                    sendViaWhatsAppApp(message);
+                }
+            });
+        });
+    </script>
 </body>
 </html>
