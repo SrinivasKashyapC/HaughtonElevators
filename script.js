@@ -318,40 +318,56 @@ let currentModalSlide = 0;
 
 // Function to show specific modal slide
 function showModalSlide(index) {
+    console.log('Showing modal slide:', index, 'of', modalSlides.length);
+    
     // Ensure index is within bounds
     if (index >= modalSlides.length) index = 0;
     if (index < 0) index = modalSlides.length - 1;
     
     // Remove active and prev classes from all slides
-    modalSlides.forEach(slide => {
+    modalSlides.forEach((slide, i) => {
         slide.classList.remove('active', 'prev');
+        console.log('Slide', i, 'classes removed');
     });
     
     // Add active class to current slide
     if (modalSlides[index]) {
         modalSlides[index].classList.add('active');
+        console.log('Slide', index, 'set to active');
     }
     
     currentModalSlide = index;
+    console.log('Current modal slide updated to:', currentModalSlide);
 }
 
 // Function to go to next modal slide
 function nextModalSlide() {
+    console.log('🔴 Next slide function called - current:', currentModalSlide);
     const nextIndex = (currentModalSlide + 1) % modalSlides.length;
+    console.log('🔴 Moving to slide:', nextIndex);
     showModalSlide(nextIndex);
 }
 
 // Function to go to previous modal slide
 function prevModalSlide() {
+    console.log('🔵 Previous slide function called - current:', currentModalSlide);
     const prevIndex = currentModalSlide === 0 ? modalSlides.length - 1 : currentModalSlide - 1;
+    console.log('🔵 Moving to slide:', prevIndex);
     showModalSlide(prevIndex);
 }
 
 // Function to open modal
 function openModal(slideIndex = 0) {
+    console.log('Opening modal with slide:', slideIndex);
     modal.classList.add('active');
     document.body.style.overflow = 'hidden';
     showModalSlide(slideIndex);
+    
+    // Setup navigation buttons when modal opens
+    setTimeout(() => {
+        setupModalNavigation();
+        console.log('Modal navigation setup complete');
+    }, 100);
 }
 
 // Function to close modal
@@ -374,19 +390,60 @@ if (modalClose) {
     modalClose.addEventListener('click', closeModal);
 }
 
-if (modalPrev) {
-    modalPrev.addEventListener('click', function(e) {
-        e.preventDefault();
-        prevModalSlide();
-    });
+// Enhanced modal navigation with multiple fallback methods
+function setupModalNavigation() {
+    const prevBtn = document.getElementById('modalPrev');
+    const nextBtn = document.getElementById('modalNext');
+    
+    console.log('Setting up modal navigation:', {prev: prevBtn, next: nextBtn});
+    
+    if (prevBtn) {
+        // Remove any existing listeners
+        prevBtn.replaceWith(prevBtn.cloneNode(true));
+        const newPrevBtn = document.getElementById('modalPrev');
+        
+        newPrevBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            console.log('🔵 Previous button clicked!');
+            prevModalSlide();
+        });
+        
+        newPrevBtn.addEventListener('mousedown', function(e) {
+            e.preventDefault();
+            console.log('🔵 Previous button mousedown!');
+        });
+        
+        newPrevBtn.style.pointerEvents = 'auto';
+        newPrevBtn.style.cursor = 'pointer';
+        console.log('Previous button setup complete');
+    }
+    
+    if (nextBtn) {
+        // Remove any existing listeners
+        nextBtn.replaceWith(nextBtn.cloneNode(true));
+        const newNextBtn = document.getElementById('modalNext');
+        
+        newNextBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            console.log('🔴 Next button clicked!');
+            nextModalSlide();
+        });
+        
+        newNextBtn.addEventListener('mousedown', function(e) {
+            e.preventDefault();
+            console.log('🔴 Next button mousedown!');
+        });
+        
+        newNextBtn.style.pointerEvents = 'auto';
+        newNextBtn.style.cursor = 'pointer';
+        console.log('Next button setup complete');
+    }
 }
 
-if (modalNext) {
-    modalNext.addEventListener('click', function(e) {
-        e.preventDefault();
-        nextModalSlide();
-    });
-}
+// Call setup when modal is opened
+setupModalNavigation();
 
 // Close modal when clicking backdrop
 if (modal) {
@@ -446,9 +503,45 @@ function handleModalSwipe() {
 
 // Initialize modal slides
 document.addEventListener('DOMContentLoaded', function() {
+    console.log('DOM loaded - checking modal elements...');
+    console.log('Modal:', modal);
+    console.log('Modal Prev:', modalPrev);
+    console.log('Modal Next:', modalNext);
+    console.log('Modal Slides:', modalSlides.length);
+    
     if (modalSlides.length > 0) {
         showModalSlide(0);
+        console.log('Modal initialized with', modalSlides.length, 'slides');
     }
+    
+    // Double-check button event listeners after DOM is ready
+    setTimeout(() => {
+        const prevBtn = document.getElementById('modalPrev');
+        const nextBtn = document.getElementById('modalNext');
+        
+        console.log('Rechecking buttons - Prev:', prevBtn, 'Next:', nextBtn);
+        
+        // Re-add event listeners if needed
+        if (prevBtn && !prevBtn.hasAttribute('data-listener-added')) {
+            prevBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                console.log('Previous button clicked (backup listener)');
+                prevModalSlide();
+            });
+            prevBtn.setAttribute('data-listener-added', 'true');
+        }
+        
+        if (nextBtn && !nextBtn.hasAttribute('data-listener-added')) {
+            nextBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                console.log('Next button clicked (backup listener)');
+                nextModalSlide();
+            });
+            nextBtn.setAttribute('data-listener-added', 'true');
+        }
+    }, 100);
 });
 
 // Touch/Swipe functionality for mobile

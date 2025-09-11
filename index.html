@@ -113,7 +113,7 @@
 
     <!-- Products Section -->
     <section id="products" class="products-section py-5">
-        <div class="container">
+        <div class="container-fluid">
             <div class="row">
                 <div class="col-12 text-center mb-5" data-aos="fade-up">
                     <h2 class="section-title">A Wide Range of Quality Elevator Products</h2>
@@ -121,78 +121,122 @@
                 </div>
             </div>
             
-            <!-- Product Slider -->
-            <div class="product-slider-container" data-aos="fade-up" data-aos-delay="200">
-                <div class="slider-wrapper">
-                    <button class="slider-btn slider-btn-left" id="prevBtn">
-                        <i class="fas fa-chevron-left"></i>
-                    </button>
-                    
-                    <div class="products-slider" id="productsSlider">
-                        <div class="product-slide active">
-                            <div class="product-item">
-                                <img src="passenger-lift.png" alt="Passenger Lifts" class="product-img">
-                                <div class="product-details">
-                                    <h5>Passenger Lifts</h5>
-                                    <p>Modern and efficient passenger transportation</p>
-                                </div>
-                            </div>
+            <div class="panels-section">
+                <div class="panels-viewport">
+                    <!-- Simple horizontal scroll container -->
+                    <div class="horizontal-panels-container" data-aos="fade-up" data-aos-delay="200">
+                
+                <!-- Passenger Lifts Panel -->
+                <div class="horizontal-panel" data-panel="passenger">
+                    <div class="panel-background">
+                        <img src="passenger-lift.png" alt="Passenger Lifts" class="panel-bg-image">
+                        <div class="panel-gradient"></div>
+                    </div>
+                    <div class="panel-content-card">
+                        <div class="card-header">
+                            <h3>Passenger Lifts</h3>
+                            <div class="card-icon">👥</div>
                         </div>
-                        
-                        <div class="product-slide">
-                            <div class="product-item">
-                                <img src="hospital-lift.png" alt="Hospital Lifts" class="product-img">
-                                <div class="product-details">
-                                    <h5>Hospital Lifts</h5>
-                                    <p>Specialized lifts for medical facilities</p>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="product-slide">
-                            <div class="product-item">
-                                <img src="goods-lift.png" alt="Goods Lifts" class="product-img">
-                                <div class="product-details">
-                                    <h5>Goods Lifts</h5>
-                                    <p>Heavy-duty cargo transportation solutions</p>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="product-slide">
-                            <div class="product-item">
-                                <img src="car-lift.png" alt="Car Lifts" class="product-img">
-                                <div class="product-details">
-                                    <h5>Car Lifts</h5>
-                                    <p>Automotive vertical transportation systems</p>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="product-slide">
-                            <div class="product-item">
-                                <img src="dumb-waiter.png" alt="Dumbwaiter Lifts" class="product-img">
-                                <div class="product-details">
-                                    <h5>Dumbwaiter Lifts</h5>
-                                    <p>Compact service elevators for small loads</p>
-                                </div>
-                            </div>
+                        <div class="card-description">
+                            <p>Basic lifts for day-to-day use by passengers</p>
+                            <ul class="feature-points">
+                                <li>Comfortable & Safe</li>
+                                <li>Energy Efficient</li>
+                                <li>Smooth Operation</li>
+                            </ul>
                         </div>
                     </div>
-                    
-                    <button class="slider-btn slider-btn-right" id="nextBtn">
-                        <i class="fas fa-chevron-right"></i>
-                    </button>
                 </div>
-                
-                <!-- Slider Dots/Indicators -->
-                <div class="slider-dots">
-                    <span class="dot active" data-slide="0"></span>
-                    <span class="dot" data-slide="1"></span>
-                    <span class="dot" data-slide="2"></span>
-                    <span class="dot" data-slide="3"></span>
-                    <span class="dot" data-slide="4"></span>
+
+                <!-- Hospital Lifts Panel -->
+                <div class="horizontal-panel" data-panel="hospital">
+                    <div class="panel-background">
+                        <img src="hospital-lift.png" alt="Hospital Lifts" class="panel-bg-image">
+                        <div class="panel-gradient"></div>
+                    </div>
+                    <div class="panel-content-card">
+                        <div class="card-header">
+                            <h3>Hospital Lifts</h3>
+                            <div class="card-icon">🏥</div>
+                        </div>
+                        <div class="card-description">
+                            <p>Specialized lifts for medical facilities</p>
+                            <ul class="feature-points">
+                                <li>Hygienic Design</li>
+                                <li>Emergency Features</li>
+                                <li>Patient Comfort</li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
+
+                <!-- Goods Lifts Panel -->
+                <div class="horizontal-panel" data-panel="goods">
+                    <div class="panel-background">
+                        <img src="goods-lift.png" alt="Goods Lifts" class="panel-bg-image">
+                        <div class="panel-gradient"></div>
+                    </div>
+                    <div class="panel-content-card">
+                        <div class="card-header">
+                            <h3>Goods Lifts</h3>
+                            <div class="card-icon">📦</div>
+                        </div>
+                        <div class="card-description">
+                            <p>Heavy-duty lifts for cargo transportation</p>
+                            <ul class="feature-points">
+                                <li>High Load Capacity</li>
+                                <li>Robust Construction</li>
+                                <li>Industrial Grade</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Car Lifts Panel -->
+                <div class="horizontal-panel" data-panel="car">
+                    <div class="panel-background">
+                        <img src="car-lift.png" alt="Car Lifts" class="panel-bg-image">
+                        <div class="panel-gradient"></div>
+                    </div>
+                    <div class="panel-content-card">
+                        <div class="card-header">
+                            <h3>Car Lifts</h3>
+                            <div class="card-icon">🚗</div>
+                        </div>
+                        <div class="card-description">
+                            <p>Automotive lifts for parking solutions</p>
+                            <ul class="feature-points">
+                                <li>Space Saving</li>
+                                <li>Remote Control</li>
+                                <li>Safety Systems</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dumbwaiter Lifts Panel -->
+                <div class="horizontal-panel" data-panel="dumbwaiter">
+                    <div class="panel-background">
+                        <img src="dumb-waiter.png" alt="Dumbwaiter Lifts" class="panel-bg-image">
+                        <div class="panel-gradient"></div>
+                    </div>
+                    <div class="panel-content-card">
+                        <div class="card-header">
+                            <h3>Dumbwaiter</h3>
+                            <div class="card-icon">🍽️</div>
+                        </div>
+                        <div class="card-description">
+                            <p>Compact service elevators for small items</p>
+                            <ul class="feature-points">
+                                <li>Space Efficient</li>
+                                <li>Quiet Operation</li>
+                                <li>Easy Installation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             </div>
         </div>
     </section>
@@ -974,6 +1018,19 @@
                     sendViaWhatsAppApp(message);
                 }
             });
+        });
+        
+        // ===== SIMPLE HORIZONTAL PANELS - NO INTERACTIONS =====
+        document.addEventListener('DOMContentLoaded', function() {
+            const panels = document.querySelectorAll('.horizontal-panel');
+            
+            // Add basic accessibility features
+            panels.forEach((panel, index) => {
+                panel.setAttribute('tabindex', '0');
+                panel.setAttribute('aria-label', `${panel.querySelector('.card-header h3').textContent} elevator information`);
+            });
+            
+            console.log('Simple horizontal panels loaded successfully');
         });
     </script>
 </body>
